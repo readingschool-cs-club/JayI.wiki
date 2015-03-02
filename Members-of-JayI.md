@@ -3,3 +3,6 @@ These are the people who are currently working on JayI:
 * coderbeard
 * the-twee
 * SirEdBr
+* raehik
+* Zephyr12
+* Chikkibabes
