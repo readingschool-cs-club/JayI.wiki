@@ -1,1 +1,1 @@
-Brought to you by readingschool-cs-club&trade;
+Brought to you by [readingschool-cs-club&trade;](/readingschool-cs-club)
