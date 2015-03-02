@@ -1,4 +1,2 @@
-```
-rm -rf /dev/my-life
-python JayI.py < /dev/my-heart
-```
+`rm -rf /dev/my-life`
+`python JayI.py < /dev/my-heart`
