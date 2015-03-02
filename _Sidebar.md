@@ -1,2 +1,2 @@
-    rm -rf /dev/my-old-life
-    python JayI.py > /dev/my-new-awesome-life
+    rm -rf /dev/my-life
+    ln -s JayI.py /dev/my-life
