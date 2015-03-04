@@ -5,5 +5,5 @@ JayI is a revolutionary new program created and developed by the team at [Readin
 
 We aim to develop JayI until it has transformed into a fully functioning AI, even more so than it is now. If you find any bugs, please [file an issue](/readingschool-cs-club/JayI/issues).
 
-           JayI
+JayI
 _Bringing Computers To Life_
