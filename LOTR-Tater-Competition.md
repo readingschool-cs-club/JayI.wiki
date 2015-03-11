@@ -1,1 +1,0 @@
-Welcome to the monthly tater competition! If you want to enter, please message the owners of redingschool-cs-club in advance. Please include your answer to the question 'what's tater's precious?'.
